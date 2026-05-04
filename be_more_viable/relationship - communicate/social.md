@@ -1,0 +1,4 @@
+- **Family** (origin, continuity, belonging)
+- **Love** (intimacy, union, vulnerability)
+- **Friendship** (companionship, shared growth)
+- **Community** (collaboration, contribution, society)
